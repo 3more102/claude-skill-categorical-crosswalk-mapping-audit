@@ -1,0 +1,1 @@
+{"source_labels":["A","B","C"],"target_labels":["x","y","z"],"claims":[{"source":"A","target":"x"},{"source":"A","target":"x"},{"source":"A","target":"y"},{"source":"B","target":"x"},{"source":"ghost","target":"unknown"}],"cardinality":"one-to-one","require_target_coverage":true}

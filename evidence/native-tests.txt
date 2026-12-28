@@ -1,0 +1,33 @@
+test_ambiguous_many_to_one (test_audit.Tests.test_ambiguous_many_to_one) ... ok
+test_byte_count_mismatch (test_audit.Tests.test_byte_count_mismatch) ... ok
+test_case_distinct (test_audit.Tests.test_case_distinct) ... ok
+test_colliding (test_audit.Tests.test_colliding) ... ok
+test_directory (test_audit.Tests.test_directory) ... ok
+test_duplicate (test_audit.Tests.test_duplicate) ... ok
+test_duplicate_json_keys (test_audit.Tests.test_duplicate_json_keys) ... ok
+test_duplicate_unknown (test_audit.Tests.test_duplicate_unknown) ... ok
+test_empty_claims (test_audit.Tests.test_empty_claims) ... ok
+test_fifo (test_audit.Tests.test_fifo) ... ok
+test_invalid_schema (test_audit.Tests.test_invalid_schema) ... ok
+test_malformed_and_nonfinite (test_audit.Tests.test_malformed_and_nonfinite) ... ok
+test_many_to_one (test_audit.Tests.test_many_to_one) ... ok
+test_missing (test_audit.Tests.test_missing) ... ok
+test_modify_during_read (test_audit.Tests.test_modify_during_read) ... ok
+test_open_flags (test_audit.Tests.test_open_flags) ... ok
+test_optional_target_coverage (test_audit.Tests.test_optional_target_coverage) ... ok
+test_pass (test_audit.Tests.test_pass) ... ok
+test_replace_after_read (test_audit.Tests.test_replace_after_read) ... ok
+test_replace_before_open (test_audit.Tests.test_replace_before_open) ... ok
+test_required_target_coverage (test_audit.Tests.test_required_target_coverage) ... ok
+test_seeded_oracle_cli (test_audit.Tests.test_seeded_oracle_cli) ... ok
+test_stable_read (test_audit.Tests.test_stable_read) ... ok
+test_symlink (test_audit.Tests.test_symlink) ... ok
+test_unicode_not_normalized (test_audit.Tests.test_unicode_not_normalized) ... ok
+test_unknown_both (test_audit.Tests.test_unknown_both) ... ok
+test_unknown_source (test_audit.Tests.test_unknown_source) ... ok
+test_unknown_target (test_audit.Tests.test_unknown_target) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests
+
+OK
